@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Priyadharshini S | Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+  <!-- Hero & Top Navigation -->
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <nav class="navbar" aria-label="Primary Navigation">
+      <div class="container nav-inner">
+        <a href="#top" class="brand-mark">Priyadharshini S</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">About me</a></li>
+          <li><a href="#skills">My skills</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contacts">Contacts</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="hero-content container">
+      <h1 id="heroTitle">
+        Hi there! My name is <span id="heroName">Priyadharshini</span> and<br />
+        I'm a <span class="accent-role" id="heroRole">full stack developer</span>
+      </h1>
+      <button type="button" class="btn-pill" id="downloadCvBtn">Download the CV</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- About Me Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About me</h2>
+        <div class="section-divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <span class="divider-triangle"></span>
+          <span class="divider-line"></span>
+        </div>
+        <p class="about-text" id="aboutText">
+          Motivated and enthusiastic fresher aspiring to become a Full Stack Developer. Possess knowledge of programming, web technologies, and database management. Eager to develop user-friendly web applications, learn new technologies, and contribute to organizational growth.
+        </p>
+        <div class="info-strip" id="educationStrip"></div>
+      </div>
+    </section>
+
+    <!-- My Skills Section -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">My skills</h2>
+        <div class="section-divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <span class="divider-triangle"></span>
+          <span class="divider-line"></span>
+        </div>
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section">
+      <div class="container">
+        <h2 class="section-title">Portfolio</h2>
+        <div class="section-divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <span class="divider-triangle"></span>
+          <span class="divider-line"></span>
+        </div>
+        <div class="portfolio-grid" id="portfolioGrid"></div>
+        <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Portfolio pages"></div>
+      </div>
+    </section>
+
+    <!-- Contacts Section -->
+    <section id="contacts" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Contacts</h2>
+        <div class="section-divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <span class="divider-triangle"></span>
+          <span class="divider-line"></span>
+        </div>
+        <div class="contacts-grid" id="contactsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="copyright" id="copyrightText">Copyright © 2026 Priyadharshini S</p>
+      <a href="#top" class="back-to-top" id="backToTop">
+        BACK TO TOP <span class="chevron-up" aria-hidden="true">⌃</span>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">×</button>
+      <span class="modal-badge" id="modalBadge"></span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDescription"></p>
+      <div class="modal-tags" id="modalTags"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
